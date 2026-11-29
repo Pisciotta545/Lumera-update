@@ -1,5 +1,6 @@
 {
-  "version": "2.5.1",
-  "url": "https://github.com/Pisciotta545/Lumera-update/releases/download/actualizador/LumeraPresent-v2.5.1.exe",
-  "notas": "Lumera Present 2.5.1 — ▭ Franja de la letra: al arrastrarla en la vista previa aparecen guías del medio de la pantalla; se ponen amarillas cuando la franja queda centrada y, cerca del medio, se pega sola al centro."
+  "version": "2.5.2",
+  "url": "https://github.com/Pisciotta545/Lumera-update/releases/download/actualizador/LumeraPresent-v2.5.2.exe",
+  "url_linux": "https://github.com/Pisciotta545/Lumera-update/releases/download/actualizador/LumeraPresent-v2.5.2.tar.gz",
+  "notas": "Lumera Present 2.5.2 — 🎬 Fondos de video: Lumera usa mucha menos memoria (antes podía llegar a 3 GB) y el video se pausa cuando no se proyecta. 🖼 Las miniaturas de los videos se generan solas. 📽 El proyector se reacomoda solo si cambia la resolución o se enchufa el proyector con Lumera abierto. 📦 Exportar canciones ahora puede llevar también los fondos con su configuración (tipografía, tamaños, colores, franja), para importarlos en otro Lumera. 🐧 Primera versión para Ubuntu."
 }
