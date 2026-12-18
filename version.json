@@ -1,6 +1,5 @@
 {
-  "version": "2.5.2",
-  "url": "https://github.com/Pisciotta545/Lumera-update/releases/download/actualizador/LumeraPresent-v2.5.2.exe",
-  "url_linux": "https://github.com/Pisciotta545/Lumera-update/releases/download/actualizador/LumeraPresent-v2.5.2.tar.gz",
-  "notas": "Lumera Present 2.5.2 — 🎬 Fondos de video: Lumera usa mucha menos memoria (antes podía llegar a 3 GB) y el video se pausa cuando no se proyecta. 🖼 Las miniaturas de los videos se generan solas. 📽 El proyector se reacomoda solo si cambia la resolución o se enchufa el proyector con Lumera abierto. 📦 Exportar canciones ahora puede llevar también los fondos con su configuración (tipografía, tamaños, colores, franja), para importarlos en otro Lumera. 🐧 Primera versión para Ubuntu."
+  "version": "2.5.3",
+  "url": "https://github.com/Pisciotta545/Lumera-update/releases/download/actualizador/LumeraPresent-v2.5.3.exe",
+  "notas": "Lumera Present 2.5.3 — 📱 Control remoto: un toque en el celular ya no se ejecuta dos veces cuando el Wi-Fi anda lento (por ejemplo, «siguiente» avanzaba dos diapositivas). Para que funcione, actualizá también Lumera Remoto en el celular a la 1.1.9."
 }
