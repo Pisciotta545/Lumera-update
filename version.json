@@ -1,6 +1,6 @@
 {
-  "version": "2.5.5",
-  "url": "https://github.com/Pisciotta545/Lumera-update/releases/download/actualizador/LumeraPresent-v2.5.5.exe",
-  "url_linux": "https://github.com/Pisciotta545/Lumera-update/releases/download/actualizador/LumeraPresent-v2.5.5.tar.gz",
-  "notas": "Lumera Present 2.5.5 — 🌐 Presentación HTML: ahora también podés agregar links web (Google Slides, Canva o cualquier página) con «＋ Agregar link web». Se abren en Chrome a pantalla completa en el proyector, se manejan con las flechas y los botones de Lumera, y se cierran con Esc. 🎵 Gemini: se corrigió el aviso cuando no puede buscar en internet."
+  "version": "2.5.6",
+  "url": "https://github.com/Pisciotta545/Lumera-update/releases/download/actualizador/LumeraPresent-v2.5.6.exe",
+  "url_linux": "https://github.com/Pisciotta545/Lumera-update/releases/download/actualizador/LumeraPresent-v2.5.6.tar.gz",
+  "notas": "Lumera Present 2.5.6 — ▶ Tareas programadas: nueva acción «Reproducir en orden». Armá una lista de videos, imágenes y páginas web (o archivos HTML) y Lumera los pasa solos, uno detrás de otro, con el proyector en negro entre cada uno. Se arranca con «▶ Reproducir ahora» o a una hora, y mientras corre tenés «Siguiente» y «Detener». Una página puede avisar que terminó cerrándose sola. 🌐 Presentación HTML: ya no aparece el cartel «¿Restaurar las páginas?» de Chrome."
 }
