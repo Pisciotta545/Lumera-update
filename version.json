@@ -1,6 +1,6 @@
 {
-  "version": "2.5.6",
-  "url": "https://github.com/Pisciotta545/Lumera-update/releases/download/actualizador/LumeraPresent-v2.5.6.exe",
-  "url_linux": "https://github.com/Pisciotta545/Lumera-update/releases/download/actualizador/LumeraPresent-v2.5.6.tar.gz",
-  "notas": "Lumera Present 2.5.6 — ▶ Tareas programadas: nueva acción «Reproducir en orden». Armá una lista de videos, imágenes y páginas web (o archivos HTML) y Lumera los pasa solos, uno detrás de otro, con el proyector en negro entre cada uno. Se arranca con «▶ Reproducir ahora» o a una hora, y mientras corre tenés «Siguiente» y «Detener». Una página puede avisar que terminó cerrándose sola. 🌐 Presentación HTML: ya no aparece el cartel «¿Restaurar las páginas?» de Chrome."
+  "version": "2.5.7",
+  "url": "https://github.com/Pisciotta545/Lumera-update/releases/download/actualizador/LumeraPresent-v2.5.7.exe",
+  "url_linux": "https://github.com/Pisciotta545/Lumera-update/releases/download/actualizador/LumeraPresent-v2.5.7.tar.gz",
+  "notas": "Lumera Present 2.5.7 — ✂ Canciones: clic derecho en una estrofa → «Separar estrofa…» para elegir cuántas líneas dejar en cada una (como en Holyrics), y nuevo ajuste «Una línea, máximo 2 renglones» que separa solo las estrofas largas. ⏰ Tareas programadas: lo que armás se guarda solo, ya no se pierde. 🎤 Biblia: recuerda los nombres de quienes predican para elegirlos con un toque."
 }
